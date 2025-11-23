@@ -1,0 +1,20 @@
+[
+    {
+        "id": "04e06738-ee07-421f-a25f-0c8b51f7594e",
+        "name": "banana",
+        "colour": "yellow",
+        "vitamin": "vitamin A, vitamin B, vitamin B6"
+    },
+    {
+        "id": "31ffeeac-0fc8-4b5e-9835-58fa8988684b",
+        "name": "apple",
+        "colour": "yellow, green, red",
+        "vitamin": "tiamin, vitamin B, riboflavin"
+    },
+    {
+        "id": "7c2cb294-70aa-4c84-93e3-149777cdc6e3",
+        "name": "cherry ",
+        "colour": "red",
+        "vitamin": "Vitamin K, Folate , Potassium"
+    }
+]

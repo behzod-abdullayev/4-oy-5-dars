@@ -1,0 +1,30 @@
+[
+    {
+        "id": "19dcc70c-1525-4424-b833-e6aeeca16fc2",
+        "name": "tigerr244",
+        "home": "forest",
+        "meal": "meat",
+        "type": "carnivore"
+    },
+    {
+        "id": "6894fec9-80ac-43ae-b971-1373df4b45d6",
+        "name": "zebra",
+        "home": "forest",
+        "meal": "meat",
+        "type": "herbivore"
+    },
+    {
+        "id": "ffe07571-6566-434d-810a-967a1bc98981",
+        "name": "dog",
+        "home": " house",
+        "meal": "meat, plant",
+        "type": "herbivore, carnivore"
+    },
+    {
+        "id": "3ca65cd7-bb12-4137-b382-f8654065ed48",
+        "name": "dog",
+        "home": " house",
+        "meal": "meat, plant",
+        "type": "herbivore, carnivore"
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "id": "e90d4874-51a4-4cdd-a49e-daeadb725726",
+        "country": "UZBEKISTAN",
+        "population": "37 MILLION",
+        "defenseBudget": " 2,800,500,000 $",
+        "purchasingPower": "319,174,000,000 $",
+        "totalAircraft": "192",
+        "tankStrength": "340",
+        "amoredVehicles": "2970",
+        "fleetStrength": "none (land locked)",
+        "worldRank": "58"
+    },
+    {
+        "id": "f7572f3a-2e9b-4650-bb6c-fd00ffeb7aa1",
+        "country": "kazakhsan",
+        "population": "20 MILLION",
+        "defenseBudget": " 2,048,700,000 $",
+        "purchasingPower": "705,520,000,000 $",
+        "totalAircraft": "198",
+        "tankStrength": "350",
+        "amoredVehicles": "7,736",
+        "fleetStrength": "26",
+        "worldRank": "57"
+    },
+    {
+        "id": "09ba7585-a433-44aa-9752-1e7fa009d1ae",
+        "country": "CHINA",
+        "population": "1.4 BILLION",
+        "defenseBudget": " 266,850,000,000 $",
+        "purchasingPower": "31,227,000,000,000 $",
+        "totalAircraft": "3309",
+        "tankStrength": "6800",
+        "amoredVehicles": "144,017",
+        "fleetStrength": "754",
+        "worldRank": "3"
+    }
+]
